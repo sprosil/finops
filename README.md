@@ -106,4 +106,4 @@ All data in this repo is synthetic. Acme Analytics, its users and its workloads 
 
 MIT. Use it, adapt it and share it.
 
-If you find a leak in your own workspace with this, I'd love to hear about it. Open an issue or reach out on [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE).
+If you find a leak in your own workspace with this, I'd love to hear about it. Open an issue or reach out on [LinkedIn](https://www.linkedin.com/in/sofia-prosiliakou/).
