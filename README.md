@@ -8,7 +8,7 @@ The detection queries work on the **real** system tables too. Change one dropdow
 
 📖 Read the full walkthrough on Medium: [I Planted 5 Cost Leaks in a Databricks Workspace. Here's How to Find Them with SQL](https://medium.com/@YOUR-USERNAME/ARTICLE-LINK)
 
-![Dashboard](images/dashboard.png)
+![Dashboard](images/1_overview.png)
 
 ---
 
